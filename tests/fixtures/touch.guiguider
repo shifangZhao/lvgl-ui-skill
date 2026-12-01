@@ -1,0 +1,40 @@
+{
+  "projectSettings": {
+    "resolution": {"width": 240, "height": 320}
+  },
+  "FrontJson": [
+    {
+      "name": "scrTouch",
+      "type": "scr",
+      "left": 0,
+      "top": 0,
+      "width": 240,
+      "height": 320,
+      "list": [
+        {
+          "name": "btn_small",
+          "type": "btn",
+          "left": 10,
+          "top": 60,
+          "width": 36,
+          "height": 24,
+          "style": [
+            {"part": "LV_PART_MAIN"}
+          ]
+        },
+        {
+          "name": "btn_ok",
+          "type": "btn",
+          "left": 100,
+          "top": 60,
+          "width": 36,
+          "height": 24,
+          "style": [
+            {"part": "LV_PART_MAIN"}
+          ],
+          "ext_click_pad": 8
+        }
+      ]
+    }
+  ]
+}

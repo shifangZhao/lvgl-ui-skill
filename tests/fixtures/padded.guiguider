@@ -1,0 +1,49 @@
+{
+  "projectSettings": {
+    "resolution": {"width": 240, "height": 320}
+  },
+  "FrontJson": [
+    {
+      "name": "scrTest",
+      "type": "scr",
+      "left": 0,
+      "top": 0,
+      "width": 240,
+      "height": 320,
+      "style": [
+        {"part": "LV_PART_MAIN", "pad_all": 10}
+      ],
+      "list": [
+        {
+          "name": "cont",
+          "type": "cont",
+          "left": 150,
+          "top": 40,
+          "width": 80,
+          "height": 100,
+          "style": [
+            {
+              "part": "LV_PART_MAIN",
+              "border_width": 2,
+              "pad_left": 10,
+              "pad_top": 10
+            }
+          ],
+          "child": [
+            {
+              "name": "child",
+              "type": "obj",
+              "left": 70,
+              "top": 0,
+              "width": 20,
+              "height": 20,
+              "style": [
+                {"part": "LV_PART_MAIN"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

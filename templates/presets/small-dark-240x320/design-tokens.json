@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "name": "small-dark-240x320",
+    "version": "1.1",
+    "resolution": [240, 320],
+    "color_depth": 16,
+    "description": "240x320 RGB565 深色小屏 preset，可按比例放大",
+    "scope": "preset，不是通用色板。换分辨率、浅色主题或品牌色时复制本文件改值。",
+    "assumptions": [
+      "RGB565",
+      "触摸输入",
+      "中文界面",
+      "深色底",
+      "7 档字号"
+    ]
+  },
+  "color": {
+    "primitive": {
+      "neutral_950": "#0E1418",
+      "neutral_900": "#16202A",
+      "neutral_850": "#18222C",
+      "neutral_800": "#1A2430",
+      "neutral_700": "#24303A",
+      "neutral_100": "#E6EEF3",
+      "neutral_400": "#8FA3B0",
+      "neutral_500": "#5A6B76",
+      "teal_400": "#1FBFA0",
+      "teal_900": "#173A33",
+      "red_400": "#FF5252",
+      "red_950": "#2A1A1D",
+      "orange_300": "#FF8A65",
+      "blue_300": "#4FC3F7",
+      "yellow_300": "#FFD54F",
+      "purple_300": "#B48EF0",
+      "black": "#000000"
+    },
+    "semantic": {
+      "bg": "#0E1418",
+      "surface": "#16202A",
+      "surface_2": "#18222C",
+      "surface_3": "#1A2430",
+      "line": "#24303A",
+      "text": "#E6EEF3",
+      "muted": "#8FA3B0",
+      "disabled": "#5A6B76",
+      "accent": "#1FBFA0",
+      "accent_weak_bg": "#173A33",
+      "warn": "#FF5252",
+      "warn_bg": "#2A1A1D",
+      "temp": "#FF8A65",
+      "humi": "#4FC3F7",
+      "body": "#FFD54F",
+      "lux": "#B48EF0"
+    },
+    "component": {
+      "pressed_bg": "#0F1A20",
+      "header_top": "#1A2430",
+      "header_bottom": "#131B24",
+      "header_button": "#22303B",
+      "hero_top": "#1E2A36",
+      "hero_bottom": "#141C25",
+      "hero_divider": "#2B3A46",
+      "card_bottom": "#121A22",
+      "control_divider": "#243039",
+      "pill_bg": "#243039",
+      "chart_bg": "#101820",
+      "modal_top": "#201316",
+      "modal_bottom": "#170E10",
+      "button_off": "#1B2731"
+    }
+  },
+  "font": {
+    "cjk_family": "YourCjkFont_Regular",
+    "number_family": "YourNumFont_Medium",
+    "scale": [10, 12, 14, 18, 20, 26, 40],
+    "line_height_ratio": 1.32,
+    "min_size": 10
+  },
+  "spacing": {
+    "unit": 4,
+    "scale": [2, 4, 6, 8, 10, 14, 18, 24],
+    "screen_margin": 10,
+    "card_gap": 6,
+    "card_padding": 10,
+    "header_gap": 6,
+    "bottom_safe": 20
+  },
+  "radius": {
+    "screen": 0,
+    "button": 8,
+    "card": 10,
+    "hero": 12,
+    "modal": 14,
+    "pill": "h/2"
+  },
+  "shadow": {
+    "card": {"width": 6, "opa": 110, "ofs_y": 3, "spread": 0, "color": "#000000"},
+    "hero": {"width": 8, "opa": 110, "ofs_y": 3, "spread": 0, "color": "#000000"},
+    "modal": {"width": 10, "opa": 120, "ofs_y": 4, "spread": 0, "color": "#000000"}
+  },
+  "layout": {
+    "safe_area": [10, 40, 230, 300],
+    "header": {"x": 10, "y": 40, "w": 220, "h": 34},
+    "content_top": 80,
+    "hero": {"x": 10, "y": 80, "w": 220, "h": 104},
+    "card_2col": {"w": 107, "h": 68, "gap": 6},
+    "control_row": {"x": 10, "w": 220, "h": 56, "gap": 6},
+    "chart_panel": {"x": 10, "y": 100, "w": 220, "h": 140},
+    "modal": {"w": 200, "h": 148}
+  },
+  "touch": {
+    "min_target": 40,
+    "min_gap": 6,
+    "swipe_threshold_px": 30,
+    "swipe_lock_ms": 350,
+    "click_lock_ms": 200
+  },
+  "motion": {
+    "screen_transition_ms": 200,
+    "modal_ms": 180,
+    "value_ms": 150,
+    "alarm_blink_ms": 250
+  }
+}

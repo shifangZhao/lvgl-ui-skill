@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "name": "环境总览",
+    "resolution": [240, 320],
+    "design_tokens": "design-tokens.json",
+    "preset": "small-dark-240x320",
+    "notes": "示例页面规格：一屏一个主任务；所有动态文案必须在 dynamic_text 里列出。换分辨率时复制整个 preset 目录再改。"
+  },
+  "screen": {
+    "name": "scrHome",
+    "role": "环境数据总览",
+    "entry": {"from": "scrClock", "gesture": "down", "anim": "MOVE_BOTTOM"},
+    "exit": [{"gesture": "up", "to": "scrClock", "anim": "MOVE_TOP"}],
+    "states": ["normal", "no_data", "offline"],
+    "blocks": [
+      {
+        "type": "header",
+        "title": "环境总览",
+        "actions": [
+          {"name": "alm", "icon": "LV_SYMBOL_WARNING", "to": "scrAlarm", "visible": "alarm"}
+        ]
+      },
+      {
+        "type": "hero",
+        "name": "hero",
+        "rect": [10, 80, 220, 104],
+        "left": {
+          "label": "环境温度",
+          "value": {"source": "sensor.temp", "format": "%.1f", "color": "temp"},
+          "unit": "℃"
+        },
+        "divider": true,
+        "right": {
+          "label": "体表温度",
+          "value": {"source": "sensor.body", "format": "%.1f", "invalid": "--"},
+          "unit": "℃",
+          "chip": {"source": "sensor.body_valid", "on": "已测量", "off": "按键测量"}
+        }
+      },
+      {
+        "type": "card",
+        "name": "cd_h",
+        "rect": [10, 190, 107, 68],
+        "label": "湿度",
+        "value": {"source": "sensor.humi", "format": "%.0f", "color": "humi"},
+        "unit": "%",
+        "bar": {"source": "sensor.humi", "max": 100, "color": "humi"}
+      },
+      {
+        "type": "card",
+        "name": "cd_l",
+        "rect": [123, 190, 107, 68],
+        "label": "环境光",
+        "value": {"source": "sensor.lux_pct", "format": "%d", "color": "lux"},
+        "unit": "%",
+        "badge": {"source": "sensor.lux_level", "values": ["很暗", "偏暗", "适中", "明亮", "强光"]},
+        "bar": {"source": "sensor.lux_pct", "max": 100, "color": "lux"}
+      }
+    ],
+    "dynamic_text": {
+      "10": ["已测量", "按键测量"],
+      "12": ["很暗", "偏暗", "适中", "明亮", "强光"],
+      "14": ["待同步"],
+      "note": "每种字号一个隐藏标签，颜色与背景相同"
+    }
+  },
+  "runtime": {
+    "refresh_ms": 100,
+    "data_queue": "q_sensor",
+    "queue_mode": "overwrite",
+    "invalid_display": "--",
+    "stale_display": "待同步"
+  }
+}
